@@ -11,9 +11,14 @@ I build developer tools and web apps. Two problems I've been exploring lately: h
 
 ## Open Source
 
-- **[Mantine](https://github.com/mantinedev/mantine)** — Fixed `useLocalStorage` so removing a key in one tab restores the default value in other tabs. [#9707](https://github.com/mantinedev/mantine/pull/9707)
-- **[Inquirer.js](https://github.com/SBoudrias/Inquirer.js)** — Fixed a cursor jump when pressing Tab and made menu prompts distinguish keys that differ only in whitespace. [#2620](https://github.com/SBoudrias/Inquirer.js/pull/2620) · [#2622](https://github.com/SBoudrias/Inquirer.js/pull/2622)
-- **[next-i18next](https://github.com/i18next/next-i18next)** — Updated the contributor guide and verified the setup by building the example app and running the end-to-end tests. [#2365](https://github.com/i18next/next-i18next/pull/2365)
-- **[Tortoise ORM](https://github.com/tortoise/tortoise-orm)** — Fixed email validation for IPv6 address literals and added six regression tests. [#2520](https://github.com/tortoise/tortoise-orm/pull/2520)
+- **[Mantine](https://github.com/mantinedev/mantine)** — Fixed a cross-tab synchronization bug in `useLocalStorage` that left stale values when a key was removed in another tab. [#9707](https://github.com/mantinedev/mantine/pull/9707)
+
+- **[node-glob](https://github.com/isaacs/node-glob)** — Fixed a bug where excluding child matches also excluded valid files in sibling directories. [#682](https://github.com/isaacs/node-glob/pull/682)
+
+- **[Inquirer.js](https://github.com/SBoudrias/Inquirer.js)** — Fixed cursor positioning when pressing Tab and corrected how menu prompts handle whitespace-sensitive choices. [#2620](https://github.com/SBoudrias/Inquirer.js/pull/2620) · [#2622](https://github.com/SBoudrias/Inquirer.js/pull/2622)
+
+- **[PostCSS Nested](https://github.com/postcss/postcss-nested)** — Fixed a rule ordering bug in nested CSS that could unintentionally change which styles take precedence. [#190](https://github.com/postcss/postcss-nested/pull/190)
+
+- **[match-sorter](https://github.com/kentcdodds/match-sorter)** — Fixed three bugs involving Unicode fuzzy matching, nested numeric properties and inconsistent search results across mixed data types. [#181](https://github.com/kentcdodds/match-sorter/pull/181) · [#182](https://github.com/kentcdodds/match-sorter/pull/182) · [#183](https://github.com/kentcdodds/match-sorter/pull/183)
 
 [View all my merged pull requests →](https://github.com/search?q=is%3Apr+author%3ABrown-Sage+is%3Amerged&type=pullrequests)
