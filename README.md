@@ -11,9 +11,9 @@ I build developer tools and web apps. Two problems I've been exploring lately: h
 
 ## Open Source
 
-- **[Mantine](https://github.com/mantinedev/mantine)** (32k+ stars) — Fixed `useLocalStorage` so removing a key in one tab restores the default value in other tabs. [#9707](https://github.com/mantinedev/mantine/pull/9707)
-- **[Inquirer.js](https://github.com/SBoudrias/Inquirer.js)** (21k+ stars) — Fixed a cursor jump when pressing Tab and made menu prompts distinguish keys that differ only in whitespace. [#2620](https://github.com/SBoudrias/Inquirer.js/pull/2620) · [#2622](https://github.com/SBoudrias/Inquirer.js/pull/2622)
-- **[next-i18next](https://github.com/i18next/next-i18next)** (6k+ stars) — Updated the contributor guide and verified the setup by building the example app and running the end-to-end tests. [#2365](https://github.com/i18next/next-i18next/pull/2365)
-- **[Tortoise ORM](https://github.com/tortoise/tortoise-orm)** (5.6k+ stars) — Fixed email validation for IPv6 address literals and added six regression tests. [#2520](https://github.com/tortoise/tortoise-orm/pull/2520)
+- **[Mantine](https://github.com/mantinedev/mantine)** — Fixed `useLocalStorage` so removing a key in one tab restores the default value in other tabs. [#9707](https://github.com/mantinedev/mantine/pull/9707)
+- **[Inquirer.js](https://github.com/SBoudrias/Inquirer.js)** — Fixed a cursor jump when pressing Tab and made menu prompts distinguish keys that differ only in whitespace. [#2620](https://github.com/SBoudrias/Inquirer.js/pull/2620) · [#2622](https://github.com/SBoudrias/Inquirer.js/pull/2622)
+- **[next-i18next](https://github.com/i18next/next-i18next)** — Updated the contributor guide and verified the setup by building the example app and running the end-to-end tests. [#2365](https://github.com/i18next/next-i18next/pull/2365)
+- **[Tortoise ORM](https://github.com/tortoise/tortoise-orm)** — Fixed email validation for IPv6 address literals and added six regression tests. [#2520](https://github.com/tortoise/tortoise-orm/pull/2520)
 
 [View all my merged pull requests →](https://github.com/search?q=is%3Apr+author%3ABrown-Sage+is%3Amerged&type=pullrequests)
